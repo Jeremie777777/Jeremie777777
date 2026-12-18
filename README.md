@@ -1,5 +1,9 @@
 ## 📸 Galerie
 
+# [📷 OUVRIR MON ALBUM GOOGLE PHOTOS](https://photos.app.goo.gl/fNctxUEi52DPdjx5A)
+
+[![Ouvrir mon album Google Photos](https://img.shields.io/badge/Google_Photos-OUVRIR_L_ALBUM-4285F4?style=for-the-badge&logo=googlephotos&logoColor=white)](https://photos.app.goo.gl/fNctxUEi52DPdjx5A)
+
 Découvrez en photos et en vidéos mes réalisations, mes projets et mes activités.
 
 <table>
@@ -8,4 +12,3 @@ Découvrez en photos et en vidéos mes réalisations, mes projets et mes activit
 <tr><td align="center"><img src="https://raw.githubusercontent.com/Jeremie777777/Jeremie777777/main/PXL_20261027_172153918.MP-2-min.jpg" width="340" alt="Vue du matériel" /><br />Vue du matériel</td></tr>
 </table>
 
-➡️ [Ouvrir mon album Google Photos](https://photos.app.goo.gl/fNctxUEi52DPdjx5A)
